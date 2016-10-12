@@ -1,14 +1,14 @@
 #Use Cases
 
 ##Use Case 1:
-|Use Case Name       |RiderLookingForRide  |
-|--------------------|---------------------|
-|Participating Actors|Rider                |
-|Goal                |                     |
-|Trigger             |                     |
-|Preconditions       |                     |
-|Postconditions      |                     |
-|Exceptions          |                     |
+|Use Case Name       |RiderLookingForRide               |
+|--------------------|----------------------------------|
+|Participating Actors|Rider                             |
+|Goal                |Find a Ride, Arrive at Destination|
+|Trigger             |Select "Rider" after Login        |
+|Preconditions       |Has Account, Logged In            |
+|Postconditions      |                                  |
+|Exceptions          |                                  |
 
 |Basic Flow:         |                     |
 |--------------------|---------------------|
@@ -16,14 +16,14 @@
 |2                   |                     |
 
 ##Use Case 2:
-|Use Case Name       |DriverLookingForRider|
-|--------------------|---------------------|
-|Participating Actors|Driver               |
-|Goal                |                     |
-|Trigger             |                     |
-|Preconditions       |                     |
-|Postconditions      |                     |
-|Exceptions          |                     |
+|Use Case Name       |DriverLookingForRider                     |
+|--------------------|------------------------------------------|
+|Participating Actors|Driver                                    |
+|Goal                |Find a rider to transport to a destination|
+|Trigger             |Select "Driver" after Login               |
+|Preconditions       |Has Account, Logged in                    |
+|Postconditions      |                                          |
+|Exceptions          |                                          |
 
 |Basic Flow:         |                     |
 |--------------------|---------------------|
