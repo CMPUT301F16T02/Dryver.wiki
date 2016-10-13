@@ -117,7 +117,7 @@
 * Try clicking on an user in the context of a request (In a list of drivers, or a rider who created the request) and see if the correct information is displayed.
 * Change the user's profile and attempt clicking on the user again to see if the changes are reflected. 
 
-#<a name="searching"/>Searching</a>
+# <a name="searching"/>Searching</a>
 
 ## **<a name="04.01.01"/>US 04.01.01</a>: As a driver, I want to browse and search for open requests by geo-location.**
 ### Test:
@@ -135,7 +135,7 @@
 * Try letting the driver search by method of payment. 
 * Try letting the driver search by all, or blank. 
 
-#<a name="accepting"/>Accepting</a>
+# <a name="accepting"/>Accepting</a>
 
 ## **<a name="05.01.01"/>US 05.01.01</a>: As a driver,  I want to accept a request I agree with and accept that offered payment upon completion.**
 ### Test:
@@ -179,7 +179,7 @@
 ### Test:
 * Same steps as [US 08.01.01](#08.01.01), but turn on connectivity, change list view to online and see if the correct requests populate the list.
 
-#<a name="location"/>Location</a>
+# <a name="location"/>Location</a>
 
 ## **<a name="10.01.01"/>US 10.01.01</a>: As a rider, I want to specify a start and end geo-locations on a map for a request.**
 ### Test:
