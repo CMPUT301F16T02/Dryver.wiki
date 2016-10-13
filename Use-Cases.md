@@ -30,10 +30,17 @@
 |Goal                |Find a rider to transport to a destination|
 |Trigger             |Select "Driver" after Login               |
 |Preconditions       |Has Account, Logged in                    |
-|Postconditions      |                                          |
-|Exceptions          |                                          |
+|Postconditions      |has found and transported rider to destination  |
+|Exceptions          |No rider found, no payment method for rider, invalid pickup or dropoff destination|
 
 |      |Basic Flow:                       |
 |-----|---------------------|
-|1    |                     |
-|2    |                     |
+|1    |User taps "Be a Driver"                     |
+|2    |Driver chooses a request from a list                     |
+|3    |Driver confirms a request from list|
+|4    |Driver and Rider are paired|
+|5    |Driver heads to to the pick-up location|
+|6    |Rider gets in Driver's vehicle|
+|7    |Driver takes Rider to desired drop-off destination|
+|8    |Driver confirms ride completion|
+|9    |Driver confirms payment was received|
