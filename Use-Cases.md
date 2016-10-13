@@ -7,13 +7,13 @@
 |Goal                |Find a Ride, Arrive at Destination|
 |Trigger             |Select "Rider" after Login        |
 |Preconditions       |Has Account, Logged In            |
-|Postconditions      |                                  |
+|Postconditions      |Complete ride, arrived at dest.   |
 |Exceptions          |                                  |
 
-|Basic Flow:         |                     |
-|--------------------|---------------------|
-|1                   |                     |
-|2                   |                     |
+|Basic Flow: |                                |
+|------------|--------------------------------|
+|1           |Open app, select ride request   |
+|2           |                                |
 
 ##Use Case 2:
 |Use Case Name       |DriverLookingForRider                     |
