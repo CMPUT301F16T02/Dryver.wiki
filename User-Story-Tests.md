@@ -1,6 +1,6 @@
 # Testing User Stories
 
-### [Requests](#requests)
+### [Requests](#requests_l)
 [US 01.01.01](#01.01.01)  
 [US 01.02.01](#01.02.01)  
 [US 01.03.01](#01.03.01)  
@@ -9,31 +9,31 @@
 [US 01.06.01](#01.06.01)  
 [US 01.07.01](#01.07.01)  
 [US 01.08.01](#01.08.01)  
-### [Status](#status)
+### [Status](#status_l)
 [US 02.01.01](#02.01.01)  
-### [User Profile](#profile)
+### [User Profile](#profile_l)
 [US 03.01.01](#03.01.01)  
 [US 03.02.01](#03.02.01)  
 [US 03.03.01](#03.03.01)  
-### [Searching](#searching)
+### [Searching](#searching_l)
 [US 04.01.01](#04.01.01)  
 [US 04.02.01](#04.02.01)  
-### [Accepting](#accepting)
+### [Accepting](#accepting_l)
 [US 05.01.01](#05.01.01)  
 [US 05.02.01](#05.02.01)  
 [US 05.03.01](#05.03.01)  
 [US 05.04.01](#05.04.01)  
-### [Offline Behavior](#offline)
+### [Offline Behavior](#offline_l)
 [US 08.01.01](#08.01.01)  
 [US 08.02.01](#08.02.01)  
 [US 08.03.01](#08.03.01)  
 [US 08.04.01](#08.04.01)  
-### [Location](#location)
+### [Location](#location_l)
 [US 10.01.01](#10.01.01)  
 [US 10.02.01](#10.02.01)  
 
 
-# <a name="requests"/>Requests</a>:
+# <a name="requests_l"/>Requests</a>:
 
 ## **<a name="01.01.01"/>US 01.01.01</a>: As a rider, I want to request rides between two locations.**
 ### Test: 
@@ -71,7 +71,7 @@
 
 ## **<a name="01.06.01"/>US 01.06.01</a>: As a rider, I want an estimate of a fair fare to offer to drivers.**
 ### Test:
-* Try calculating the distance between the rider's current location and destination and calculating the fare from that information (Related to user story US 01.01.01).
+* Try calculating the distance between the rider's current location and destination and calculating the fare from that information (Related to user story [US 01.01.01](#01.01.01)).
 * Try the above with different algorithms.
 
 ## **<a name="01.07.01"/>US 01.07.01</a>: As a rider, I want to confirm the completion of a request and enable payment.**
@@ -87,7 +87,7 @@
 * Then, Let some drivers cancel their acceptance, check the list size.  
 * Try interacting with the list and see if the driver's profile opens up when their spot is clicked.
 
-# <a name="status"/>Status</a>
+# <a name="status_l"/>Status</a>
 
 ## **<a name="02.01.01"/>US 02.01.01</a>: As a rider or driver, I want to see the status of a request that I am involved in**
 ### Test:
@@ -97,7 +97,7 @@
 * Try letting the rider cancel the request, check status again.
 * Let an open request expire, check status again. 
 
-# <a name="profile"/>User Profile</a>
+# <a name="profile_l"/>User Profile</a>
 
 ## **<a name="03.01.01"/>US 03.01.01</a>: As an user, I want a profile with an unique username and my contact information.**
 ### Test:
@@ -117,12 +117,12 @@
 * Try clicking on an user in the context of a request (In a list of drivers, or a rider who created the request) and see if the correct information is displayed.
 * Change the user's profile and attempt clicking on the user again to see if the changes are reflected. 
 
-# <a name="searching"/>Searching</a>
+# <a name="searching_l"/>Searching</a>
 
 ## **<a name="04.01.01"/>US 04.01.01</a>: As a driver, I want to browse and search for open requests by geo-location.**
 ### Test:
 * Create some open requests with differing addresses.
-* Let the driver set his/her location of interest (Assuming the address is valid like in user story US 01.01.01).
+* Let the driver set his/her location of interest (Assuming the address is valid like in user story [US 01.01.01](#01.01.01)).
 * See if the correct requests are displayed.
 
 ## **<a name="04.02.01"/>US 04.02.01</a>: As a driver, I want to browse and search for open requests by keyword.**
@@ -135,7 +135,7 @@
 * Try letting the driver search by method of payment. 
 * Try letting the driver search by all, or blank. 
 
-# <a name="accepting"/>Accepting</a>
+# <a name="accepting_l"/>Accepting</a>
 
 ## **<a name="05.01.01"/>US 05.01.01</a>: As a driver,  I want to accept a request I agree with and accept that offered payment upon completion.**
 ### Test:
@@ -145,6 +145,9 @@
 
 ## **<a name="05.02.01"/>US 05.02.01</a>: As a driver, I want to view a list of things I have accepted that are pending, each request with its description, and locations.**
 ### Test:
+* Try letting the driver accept some open requests.
+* Let some of the riders accept the driver.
+* Change list view mode to requests the driver has accepted and pending, see if list view populates correctly
 
 ## **US <a name="05.03.01"/>US 05.03.01</a>: As a driver, I want to see if my acceptance was accepted.**
 ### Test:
@@ -157,7 +160,7 @@
 ### Test:
 * Same test cases as [US 05.03.01](#05.03.01)
 
-# <a name="offline"/>Offline Behavior</a>
+# <a name="offline_l"/>Offline Behavior</a>
 
 ## **<a name="08.01.01"/>US 08.01.01</a>: As an driver, I want to see requests that I already accepted while offline.**
 ### Test:
@@ -179,11 +182,11 @@
 ### Test:
 * Same steps as [US 08.01.01](#08.01.01), but turn on connectivity, change list view to online and see if the correct requests populate the list.
 
-# <a name="location"/>Location</a>
+# <a name="location_l"/>Location</a>
 
 ## **<a name="10.01.01"/>US 10.01.01</a>: As a rider, I want to specify a start and end geo-locations on a map for a request.**
 ### Test:
-* Same test as US 01.01.01
+* Same test as [US 01.01.01](#01.01.01)
 
 ## **<a name="10.02.01"/>US 10.02.01</a> (added 2016-02-29): As a driver, I want to view start and end geo-locations on a map for a request.**
 ### Test: 
