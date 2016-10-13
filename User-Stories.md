@@ -2,7 +2,7 @@
 
 ##General User Stories
 
-1. As an user, I want to pick between being a "driver" or a "rider".
+1. As an user, I want to be able to pick between being a "driver" or a "rider".
 2. As an user, I want to view and edit my profile.
 3. As an user, I want to view a history of my transactions/requests(Either as "driver" or "rider"). 
 
