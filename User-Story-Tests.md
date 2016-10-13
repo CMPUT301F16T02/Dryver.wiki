@@ -110,37 +110,49 @@
 * Try letting the driver accept a request and try changing the rider's payment method (Should not be permitted). 
 * Try letting the driver go out and drive the dude and see if he gets paid? I dunno man. 
 
-US 05.02.01
-As a driver, I want to view a list of things I have accepted that are pending, each request with its description, and locations.
+## **US 05.02.01: As a driver, I want to view a list of things I have accepted that are pending, each request with its description, and locations.**
+### Test:
 
-US 05.03.01
-As a driver, I want to see if my acceptance was accepted.
+## **US 05.03.01: As a driver, I want to see if my acceptance was accepted.**
+### Test:
+* Let the driver accept an open request.
+* Let the rider cancel the request.
+* Let the rider pick the driver. 
+* Let the rider pick a different driver.
 
-US 05.04.01
-As a driver, I want to be notified if my ride offer was accepted.
+## **US 05.04.01: As a driver, I want to be notified if my ride offer was accepted.**
+### Test:
+* Same test cases as US 05.03.01
 
+# Offline behavior
 
+## **US 08.01.01: As an driver, I want to see requests that I already accepted while offline.**
+### Test:
+* Try letting the driver find some open requests.
+* Turn off connectivity and let the driver accept the open requests.
+* Turn list view to offline and see if the correct requests populate the list.
 
-Offline behavior
-US 08.01.01
-As an driver, I want to see requests that I already accepted while offline.
+## **US 08.02.01: As a rider, I want to see requests that I have made while offline.**
+### Test:
+* Try letting the rider make some requests while online.
+* Turn off connectivity, and try letting the riders make some requests while offline
+* Turn list view to offline and see if the correct requests populate the list.
 
-US 08.02.01
-As a rider, I want to see requests that I have made while offline.
+## **US 08.03.01: As a rider, I want to make requests that will be sent once I get connectivity again.**
+### Test:
+* Same steps as US 08.02.01, but turn on connectivity, change list view to online and see if the correct requests populate the list.
 
-US 08.03.01
-As a rider, I want to make requests that will be sent once I get connectivity again.
+## **US 08.04.01: As a driver, I want to accept requests that will be sent once I get connectivity again.**
+### Test:
+* Same steps as US 08.01.01, but turn on connectivity, change list view to online and see if the correct requests populate the list.
 
+#Location
 
-US 08.04.01
-As a driver, I want to accept requests that will be sent once I get connectivity again.
+## **US 10.01.01: As a rider, I want to specify a start and end geo-locations on a map for a request.**
+### Test:
+* Same test as US 01.01.01
 
-
-
-Location
-US 10.01.01 
-As a rider, I want to specify a start and end geo locations on a map for a request.
-
-US 10.02.01 (added 2016-02-29)
-
-As a driver, I want to view start and end geo locations on a map for a request.
+## **US 10.02.01 (added 2016-02-29): As a driver, I want to view start and end geo-locations on a map for a request.**
+### Test: 
+* Try letting a driver click on an open request.
+* Try letting the driver click on the address.
