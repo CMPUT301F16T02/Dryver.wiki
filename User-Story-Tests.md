@@ -1,6 +1,6 @@
 # Testing User Stories
 
-## Requests:
+# Requests:
 
 ## **US 01.01.01: As a rider, I want to request rides between two locations.**
 ### Test: 
@@ -8,45 +8,62 @@
 * If GPS is disabled, use Google maps to allow the user to pick their current location.
 * Use google maps to allow the user to pick their destination. 
 * Try letting the user input invalid addresses. 
+* Try letting the user input the same address for current location and destination.
+* Try letting the user input destinations that are impossible or unrealistic to reach by vehicle.
 
 ## **US 01.02.01: As a rider, I want to see current requests I have open.**
 ### Test:
 * Try letting the user pick which request view to display (Open, accepted, completed, etc) and see if the correct view is displayed.
 * Try it when there are no open requests.
-* Try refreshing the list view when the user deletes or creates an open request to see if the list updates. 
+* Try letting some open requests expire and see if they show up in the current open requests list. 
+* Try refreshing the list view when the user cancels or creates a new open request and see if the list updates. 
 
 ## **US 01.03.01: As a rider, I want to be notified if my request is accepted.**
 ### Test:
 * Try letting 1 driver accept the open request.
 * Then let more drivers accept the open request to see if more notifications are sent. 
-* Try letting drivers accept expired requests (no notifications should be sent). 
+* Try letting drivers accept expired requests (Not permitted, therefore no notifications). 
 
 ## **US 01.04.01: As a rider, I want to cancel requests.**
 ### Test:
 * Try letting the rider cancel open requests.
 * Try letting the rider cancel accepted requests.
-* Try letting the rider cancel expired requests (Should give error).
+* Try letting the rider cancel expired requests.
 * Check the list view to see if canceled requests disappear (as they should).
 
-US 01.05.01
-As a rider, I want to be able to phone or email the driver who accepted a request.
+## **US 01.05.01: As a rider, I want to be able to phone or email the driver who accepted a request.**
+### Test:
+* Try letting users sign up without email or phone (should give error).
+* Try letting users view other user's profile page and see if their email or phone number is displayed while in the request "object".
 
-US 01.06.01
-As a rider, I want an estimate of a fair fare to offer to drivers.
+## **US 01.06.01: As a rider, I want an estimate of a fair fare to offer to drivers.**
+### Test:
+* Try calculating the distance between the rider's current location and destination and calculating the fare from that information (Related to user story US 01.01.01).
+* Try the above with different algorithms.
 
-US 01.07.01
-As a rider, I want to confirm the completion of a request and enable payment.
+## **US 01.07.01: As a rider, I want to confirm the completion of a request and enable payment.**
+### Test: 
+* Let the user select their payment option when editing their profile.
+* Try letting the rider select nothing for their payment method (should give error). 
+* Try letting the driver view the rider's profile and see if their payment method is displayed correctly.
 
-US 01.08.01
-As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously.
+## **US 01.08.01: As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously.**
+### Test:
+* Let 1 driver accept an open request, check the list size.
+* Let more drivers accept an open request, check the list size.
+* Then, Let some drivers cancel their acceptance, check the list size.  
+* Try interacting with the list and see if the driver's profile opens up when their spot is clicked.
 
+# Status
 
-Status
+## **US 02.01.01: As a rider or driver, I want to see the status of a request that I am involved in**
+### Test:
+* Let the rider successfully create a new open request, check the status of rider through the request object.
+* Let a driver accept the request, check status again. 
+* Let the rider select a driver, check status again.
+* Try letting the rider cancel the request, check status again.
 
-US 02.01.01
-As a rider or driver, I want to see the status of a request that I am involved in
-
-User profile
+# User profile
 
 US 03.01.01
 As a user, I want a profile with a unique username and my contact information.
