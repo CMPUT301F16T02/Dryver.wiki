@@ -30,7 +30,7 @@
 [US 08.04.01](#08.04.01)  
 ### [Location](#location)
 [US 10.01.01](#10.01.01)  
-[US 10.01.01](#10.01.01)  
+[US 10.02.01](#10.02.01)  
 
 
 # <a name="requests"/>Requests</a>:
@@ -97,7 +97,7 @@
 * Try letting the rider cancel the request, check status again.
 * Let an open request expire, check status again. 
 
-# User profile
+# <a name="profile"/>User Profile</a>
 
 ## **<a name="03.01.01"/>US 03.01.01</a>: As an user, I want a profile with an unique username and my contact information.**
 ### Test:
@@ -117,7 +117,7 @@
 * Try clicking on an user in the context of a request (In a list of drivers, or a rider who created the request) and see if the correct information is displayed.
 * Change the user's profile and attempt clicking on the user again to see if the changes are reflected. 
 
-#Searching
+#<a name="searching"/>Searching</a>
 
 ## **<a name="04.01.01"/>US 04.01.01</a>: As a driver, I want to browse and search for open requests by geo-location.**
 ### Test:
@@ -135,7 +135,7 @@
 * Try letting the driver search by method of payment. 
 * Try letting the driver search by all, or blank. 
 
-#Accepting
+#<a name="accepting"/>Accepting</a>
 
 ## **<a name="05.01.01"/>US 05.01.01</a>: As a driver,  I want to accept a request I agree with and accept that offered payment upon completion.**
 ### Test:
@@ -157,7 +157,7 @@
 ### Test:
 * Same test cases as [US 05.03.01](#05.03.01)
 
-# Offline behavior
+# <a name="offline"/>Offline Behavior</a>
 
 ## **<a name="08.01.01"/>US 08.01.01</a>: As an driver, I want to see requests that I already accepted while offline.**
 ### Test:
@@ -179,7 +179,7 @@
 ### Test:
 * Same steps as [US 08.01.01](#08.01.01), but turn on connectivity, change list view to online and see if the correct requests populate the list.
 
-#Location
+#<a name="location"/>Location</a>
 
 ## **<a name="10.01.01"/>US 10.01.01</a>: As a rider, I want to specify a start and end geo-locations on a map for a request.**
 ### Test:
