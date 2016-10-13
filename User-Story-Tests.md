@@ -62,29 +62,53 @@
 * Let a driver accept the request, check status again. 
 * Let the rider select a driver, check status again.
 * Try letting the rider cancel the request, check status again.
+* Let an open request expire, check status again. 
 
 # User profile
 
-US 03.01.01
-As a user, I want a profile with a unique username and my contact information.
+## **US 03.01.01: As an user, I want a profile with an unique username and my contact information.**
+### Test:
+* Try letting the user leave the username field empty.
+* Try letting 2 users input the same username.
+* Try letting the user leave the contact information field empty.
 
-US 03.02.01
-As a user, I want to edit the contact information in my profile.
+## **US 03.02.01: As an user, I want to edit the contact information in my profile.**
+### Test:
+* Try letting the user leave the contact information field empty.
+* Try letting the user view another user's profile and see if the option to edit becomes available.
+* Try letting the user exit the edit page without saving their edits.
+* Once the user edits their profile, check preexisting requests and see if the user's profile has reflected the changes from another user's view. 
 
-US 03.03.01
-As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
+## **US 03.03.01: As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.**
+### Test:
+* Try clicking on an user in the context of a request (In a list of drivers, or a rider who created the request) and see if the correct information is displayed.
+* Change the user's profile and attempt clicking on the user again to see if the changes are reflected. 
 
-Searching
+#Searching
 
-US 04.01.01
-As a driver, I want to browse and search for open requests by geo-location.
+## **US 04.01.01: As a driver, I want to browse and search for open requests by geo-location.**
+### Test:
+* Create some open requests with differing addresses.
+* Let the driver set his/her location of interest (Assuming the address is valid like in user story US 01.01.01).
+* See if the correct requests are displayed.
 
-US 04.02.01
-As a driver, I want to browse and search for open requests by keyword.
+## **US 04.02.01: As a driver, I want to browse and search for open requests by keyword.**
+### Test:
+* Try letting the driver search by address.
+* Try letting the driver search by landmarks or city names. 
+* Try letting the driver search by time of pickup. 
+* Try letting the driver search by distance. 
+* Try letting the driver search by status of request. 
+* Try letting the driver search by method of payment. 
+* Try letting the driver search by all, or blank. 
 
-Accepting
-US 05.01.01
-As a driver,  I want to accept a request I agree with and accept that offered payment upon completion.
+#Accepting
+
+## **US 05.01.01: As a driver,  I want to accept a request I agree with and accept that offered payment upon completion.**
+### Test:
+* Try letting the driver click on an open request and check if the necessary information is displayed with respect to all parties involved in the request. 
+* Try letting the driver accept a request and try changing the rider's payment method (Should not be permitted). 
+* Try letting the driver go out and drive the dude and see if he gets paid? I dunno man. 
 
 US 05.02.01
 As a driver, I want to view a list of things I have accepted that are pending, each request with its description, and locations.
