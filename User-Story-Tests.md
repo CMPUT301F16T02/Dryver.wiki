@@ -42,7 +42,7 @@
 * Use google maps to allow the user to pick their destination. 
 * Try letting the user input invalid addresses. 
 * Try letting the user input the same address for current location and destination.
-* Try letting the user input destinations that are impossible or unrealistic to reach by vehicle.
+* Try letting the user input destinations that are outside the selected city or impossible/unrealistic to reach by vehicle.
 
 ## **<a name="01.02.01"/>US 01.02.01</a>: As a rider, I want to see current requests I have open.**
 ### Test:
@@ -191,4 +191,4 @@
 ## **<a name="10.02.01"/>US 10.02.01</a> (added 2016-02-29): As a driver, I want to view start and end geo-locations on a map for a request.**
 ### Test: 
 * Try letting a driver click on an open request.
-* Try letting the driver click on the address.
+* Try letting the driver click on the address within the current city.
