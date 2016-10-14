@@ -101,7 +101,7 @@
 |Goal                |View all requests and relevant info|
 |Include             |Login| 
 |Trigger             |Select view all acceptances               |
-|Preconditions       |Has Account, Logged in, "Driver" selected after Login|
+|Preconditions       |"Driver" selected after Login|
 |Postconditions      |Correct data displayed|
 |Exceptions          |No acceptances found|
 
@@ -118,7 +118,7 @@
 |Goal                |View all requests|
 |Trigger             |Rider selects view current request|
 |Include             |Login|
-|Preconditions       |Has Account, Logged in , Select "Rider" after Login, has open request|
+|Preconditions       |Select "Rider" after Login, has open request|
 |Postconditions      |Current request status displayed correctly|
 |Exceptions          |No requests, lost internet service, Rider cancels request|
 
@@ -135,8 +135,9 @@
 |--------------------|------------------------------------------|
 |Participating Actors|Rider, Driver|
 |Goal                |View all past requests|
+|Include             |Login|
 |Trigger             |User selects view past requests|
-|Preconditions       |Has Account, Logged in , Selected "Rider" or "Driver" after Login|
+|Preconditions       |Selected "Rider" or "Driver" after Login|
 |Postconditions      |Current request status displayed correctly|
 |Exceptions          |No history, lost internet service|
 
