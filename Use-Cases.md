@@ -1,19 +1,58 @@
 #Use Cases
 
 ### [Use Cases](#use_case_1)
-[Use Case 1: RiderLookingForRide](#use_case_1)  
-[Use Case 2: DriverLookingForRider](#use_case_2)  
-[Use Case 3: DriverViewingAcceptances](#use_case_3)  
-[Use Case 4: RiderViewingCurrentRequestStatus](#use_case_4)  
+[Use Case 1: CreateAccount](#use_case_1)  
+[Use Case 2: Login](#use_case_2)  
+[Use Case 3: RiderLookingForRide](#use_case_3)  
+[Use Case 4: DriverLookingForRider](#use_case_4)  
+[Use Case 5: DriverViewingAcceptances](#use_case_5)  
+[Use Case 6: RiderViewingCurrentRequestStatus](#use_case_6)  
 
 ##<a name="use_case_1"/>Use Case 1</a>:
-|Use Case Name       |RiderLookingForRide               |
+|Use Case Name       |CreateAccount|
 |--------------------|----------------------------------|
-|Participating Actors|Rider, Driver                     |
+|Participating Actors|User|
+|Goal                |Valid account is created|
+|Trigger             |User opens app|
+|Preconditions       |Does Not Have Account, downloaded and installed app|
+|Postconditions      |Account created successfully|
+|Exceptions          |Invalid password, invalid username, timeout, other bad responses|
+
+|   |Basic Flow:|
+|---|--------------------------------|
+|1  |App displays the login screen with a password and username field, and register and submit button|
+|2  |User selects register|
+|3  |Application displays the register screen asking for relevant information such as name, dirvers license(optional if no intention to drive)|
+|4  |User enters required information such as email / pw / name / etc... and submits it|
+|5  |Application sends authentication email to user|
+|6  |User recieves email prompting them to click the link, They click the link|
+
+##<a name="use_case_2"/>Use Case 1</a>:
+|Use Case Name       |Login|
+|--------------------|----------------------------------|
+|Participating Actors|User|
+|Goal                |Login to the application using account|
+|Trigger             |User opens app|
+|Preconditions       |Has Account, downloaded and installed app|
+|Postconditions      |Logged in|
+|Exceptions          |Invalid password, invalid username, timeout, other bad responses|
+
+|   |Basic Flow:|
+|---|--------------------------------|
+|1|App displays the login screen with a password and username field, and register and submit button|
+|2|User enters his/her username in the form of email, and their password, then selects submit|
+|3|Username/Password are posted to server, response is sent back including relevant info including auth_token|
+|4|Application switches view to the main select Driver/Rider application screen, meaning login was successful|
+
+##<a name="use_case_3"/>Use Case 2</a>:
+|Use Case Name       |RiderLookingForRide|
+|--------------------|----------------------------------|
+|Participating Actors|Rider, Driver|
 |Goal                |Find a Ride, Arrive at Destination|
-|Trigger             |Select "Rider" after Login        |
-|Preconditions       |Has Account, Logged In            |
-|Postconditions      |Complete ride, arrived at dest.   |
+|Include             |Login| 
+|Trigger             |Select "Rider"|
+|Preconditions       |Has Account, Logged In|
+|Postconditions      |Complete ride, arrived at dest.|
 |Exceptions          |Invalid destination, no payment method set, invalid pickup location, no driver found, lost internet service, Rider cancels request, rider does not accept acceptance|
 
 |   |Basic Flow:|
@@ -29,13 +68,14 @@
 |9  |Rider confirms completion of their request|
 |10 |Rider enables payment|
 
-##<a name="use_case_2"/>Use Case 2</a>:
+##<a name="use_case_4"/>Use Case 2</a>:
 |Use Case Name       |DriverLookingForRider|
 |--------------------|------------------------------------------|
 |Participating Actors|Driver, Rider|
 |Goal                |Find a rider to transport to a destination|
+|Include             |Login| 
 |Trigger             |Select "Driver" after Login|
-|Preconditions       |Has Account, Logged in|
+|Preconditions       |Has Account|
 |Postconditions      |has found and transported rider to destination|
 |Exceptions          |No rider found, no payment method for rider, invalid pickup or dropoff destination, lost internet service, Rider cancels request, no valid requests found|
 
@@ -52,11 +92,12 @@
 |8    |Driver confirms ride completion|
 |9    |Driver confirms payment was received|
 
-##<a name="use_case_3"/>Use Case 3</a>:
+##<a name="use_case_5"/>Use Case 3</a>:
 |Use Case Name       |DriverViewingAcceptances                |
 |--------------------|------------------------------------------|
 |Participating Actors|Driver|
 |Goal                |View all requests and relevant info|
+|Include             |Login| 
 |Trigger             |Select view all acceptances               |
 |Preconditions       |Has Account, Logged in, "Driver" selected after Login|
 |Postconditions      |Correct data displayed|
@@ -68,12 +109,13 @@
 |2    |Driver selects a request to view more details|
 |3    |View changes to specific acceptance showing cost, locations, etc...|
 
-##<a name="use_case_4"/>Use Case 4</a>:
+##<a name="use_case_6"/>Use Case 4</a>:
 |Use Case Name       |RiderViewingCurrentRequestStatus|
 |--------------------|------------------------------------------|
 |Participating Actors|Rider|
 |Goal                |View all requests|
 |Trigger             |Rider selects view current request|
+|Include             |Login|
 |Preconditions       |Has Account, Logged in , Select "Rider" after Login, has open request|
 |Postconditions      |Current request status displayed correctly|
 |Exceptions          |No requests, lost internet servic, Rider cancels request|
