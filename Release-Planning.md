@@ -1,6 +1,9 @@
 # Release Planning
 
+**We will be using GitHub Issues for delegation and setting deadlines of individual tasks / subtasks.
+
 Here you will find the release plan for the major use cases and user stories that need to be done for project part 4, and what will be deferred until later for project part 5.
+
 
 ## What to get done before *Part 3* (October 24, 2016):
 
