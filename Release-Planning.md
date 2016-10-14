@@ -52,6 +52,18 @@ Here you will find the release plan for the major use cases and user stories tha
 * Address TA feedback and concerns
 
 ### If time permits:
+Any parts delegated to part 5
 
 ## Part 5
-* 
+
+**Essential User Stories to be completed for part 5**  
+* US 01.05.01
+* US 01.08.01
+* US 03.02.01
+* US 03.03.01
+* US 04.01.01
+* US 04.02.01
+* US 05.02.01
+* US 08.03.01
+* US 08.04.01
+
