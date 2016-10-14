@@ -4,7 +4,8 @@
 [Use Case 1: RiderLookingForRide](#use_case_1)  
 [Use Case 2: DriverLookingForRider](#use_case_2)  
 [Use Case 3: DriverViewingAcceptances](#use_case_3)  
-[Use Case 4: RiderViewingCurrentRequestStatus](#use_case_4)  
+[Use Case 4: RiderViewingCurrentRequestStatus](#use_case_4) 
+[Use Case 5: ViewPastrides](#use_case_5) 
 
 ##<a name="use_case_1"/>Use Case 1</a>:
 |Use Case Name       |RiderLookingForRide               |
@@ -84,3 +85,21 @@
 |2    |Popup window displays showing whether request has been accepted, viewed, cost, pickup and destination locations. If a driver has been accepted, show map view of driver location|
 |3    |If Driver, Rider selects Call or email|
 |4    |Email with sepcified message is send to driver, or call is made to driver|
+
+
+##<a name="use_case_5"/>Use Case 5</a>:
+|Use Case Name       |RiderViewingCurrentRequestStatus|
+|--------------------|------------------------------------------|
+|Participating Actors|Rider, Driver|
+|Goal                |View all past requests|
+|Trigger             |User selects view past requests|
+|Preconditions       |Has Account, Logged in , Selected "Rider" or "Driver" after Login|
+|Postconditions      |Current request status displayed correctly|
+|Exceptions          |No history, lost internet service|
+
+||Basic Flow:|
+|-----|---------------------|
+|1|Rider or Driver taps on History|
+|2|User chooses the Rider tab or Driver tab|
+|3|New window appears showing past requests that have been accepted or canceled along with the total cost and time are also displayed.
+|4|If Driver, Rider taps on a past request/ride, a new view opens with details and map view.|
