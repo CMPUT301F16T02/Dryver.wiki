@@ -7,12 +7,12 @@
 [Use Case 4: RiderViewingCurrentRequestStatus](#use_case_4)  
 [Use Case 5: ViewPastRides](#use_case_5)  
 [Use Case 6: RiderViewingCurrentRequestStatus](#use_case_6)  
-[Use Case 7: ViewPastRides](#use_case_7)
-[Use Case 8: RiderReceivingAcceptedRideNotification](#use_case_8)
-[Use Case 9: RiderCancelsRequest](#use_case_9)
-[Use Case 10: DriverCancelsRequest](#use_case_10)
-[Use Case 11: ViewAccountInfo](#use_case_11)
-[Use Case 12: EditAccountInfo](#use_case_12)
+[Use Case 7: ViewPastRides](#use_case_7)  
+[Use Case 8: RiderReceivingAcceptedRideNotification](#use_case_8)  
+[Use Case 9: RiderCancelsRequest](#use_case_9)  
+[Use Case 10: DriverCancelsRequest](#use_case_10)  
+[Use Case 11: ViewAccountInfo](#use_case_11)  
+[Use Case 12: EditAccountInfo](#use_case_12)  
      
 
 ##<a name="use_case_1"/>Use Case 1</a>:
@@ -134,7 +134,6 @@
 |3    |If Driver, Rider selects Call or email|
 |4    |Email with sepcified message is send to driver, or call is made to driver|
 
-
 ##<a name="use_case_7"/>Use Case 7</a>:
 |Use Case Name       |ViewPastRides|
 |--------------------|------------------------------------------|
@@ -152,7 +151,6 @@
 |2|User chooses the Rider tab or Driver tab|
 |3|New window appears showing past requests that have been accepted or canceled along with the total cost and time are also displayed.
 |4|If Driver, Rider taps on a past request/ride, a new view opens with details and map view.|
-
 
 ##<a name="use_case_8"/>Use Case 8</a>:
 |Use Case Name       |RiderReceivingAcceptedRideNotification|
