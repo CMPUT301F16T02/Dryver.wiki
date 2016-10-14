@@ -2,7 +2,7 @@
 
 ### [Use Cases](#use_case_1)
 [Use Case 1: CreateAccount](#use_case_1)  
-[Use Case 1: Login](#use_case_2)  
+[Use Case 2: Login](#use_case_2)  
 [Use Case 3: RiderLookingForRide](#use_case_3)  
 [Use Case 4: DriverLookingForRider](#use_case_4)  
 [Use Case 5: DriverViewingAcceptances](#use_case_5)  
