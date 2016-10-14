@@ -1,16 +1,22 @@
 #Use Cases
 
-##Use Case 1:
+### [Use Cases](#use_case_1)
+[RiderLookingForRide](#use_case_1)  
+[DriverLookingForRider](#use_case_2)  
+[DriverViewingAcceptances](#use_case_3)  
+[RiderViewingCurrentRequestStatus](#0use_case_4)  
+
+##<a name="use_case_1"/>Use Case 1</a>:
 |Use Case Name       |RiderLookingForRide               |
 |--------------------|----------------------------------|
-|Participating Actors|Rider                             |
+|Participating Actors|Rider, Driver                     |
 |Goal                |Find a Ride, Arrive at Destination|
 |Trigger             |Select "Rider" after Login        |
 |Preconditions       |Has Account, Logged In            |
 |Postconditions      |Complete ride, arrived at dest.   |
-|Exceptions          |Invalid destination, No payment method set, Invalid pickup location, No driver found|
+|Exceptions          |Invalid destination, no payment method set, invalid pickup location, no driver found, lost internet service, Rider cancels request, rider does not accept acceptance|
 
-|   |Basic Flow:                                |
+|   |Basic Flow:|
 |---|--------------------------------|
 |1  |Rider taps request ride|
 |2  |Rider inputs a destination|
@@ -23,20 +29,21 @@
 |9  |Rider confirms completion of their request|
 |10 |Rider enables payment|
 
-##Use Case 2:
-|Use Case Name       |DriverLookingForRider                     |
+##<a name="use_case_2"/>Use Case 2</a>:
+|Use Case Name       |DriverLookingForRider|
 |--------------------|------------------------------------------|
-|Participating Actors|Driver                                    |
+|Participating Actors|Driver, Rider|
 |Goal                |Find a rider to transport to a destination|
-|Trigger             |Select "Driver" after Login               |
-|Preconditions       |Has Account, Logged in                    |
-|Postconditions      |has found and transported rider to destination  |
-|Exceptions          |No rider found, no payment method for rider, invalid pickup or dropoff destination|
+|Trigger             |Select "Driver" after Login|
+|Preconditions       |Has Account, Logged in|
+|Postconditions      |has found and transported rider to destination|
+|Exceptions          |No rider found, no payment method for rider, invalid pickup or dropoff destination, lost internet service, Rider cancels request, no valid requests found|
 
-|      |Basic Flow:                       |
+|      |Basic Flow:|
 |-----|---------------------|
-|1    |User taps "Be a Driver"                     |
-|2    |Driver chooses a request from a list                     |
+|1    |Driver taps view open requests|
+|1    |Driver specifies a search keyword, or uses geolocation to search for request|
+|2    |Driver chooses a request from a list|
 |3    |Driver confirms a request from list|
 |4    |Driver and Rider are paired|
 |5    |Driver heads to to the pick-up location|
@@ -44,3 +51,36 @@
 |7    |Driver takes Rider to desired drop-off destination|
 |8    |Driver confirms ride completion|
 |9    |Driver confirms payment was received|
+
+##<a name="use_case_3"/>Use Case 3</a>:
+|Use Case Name       |DriverViewingAcceptances                |
+|--------------------|------------------------------------------|
+|Participating Actors|Driver|
+|Goal                |View all requests and relevant info|
+|Trigger             |Select view all acceptances               |
+|Preconditions       |Has Account, Logged in, "Driver" selected after Login|
+|Postconditions      |Correct data displayed|
+|Exceptions          |No acceptances found|
+
+|     |Basic Flow:|
+|-----|---------------------|
+|1    |A popup window appears listing all current acceptances|
+|2    |Driver selects a request to view more details|
+|3    |View changes to specific acceptance showing cost, locations, etc...|
+
+##<a name="use_case_4"/>Use Case 4</a>:
+|Use Case Name       |RiderViewingCurrentRequestStatus|
+|--------------------|------------------------------------------|
+|Participating Actors|Rider|
+|Goal                |View all requests|
+|Trigger             |Rider selects view current request|
+|Preconditions       |Has Account, Logged in , Select "Rider" after Login, has open request|
+|Postconditions      |Current request status displayed correctly|
+|Exceptions          |No requests, lost internet servic, Rider cancels request|
+
+|     |Basic Flow:|
+|-----|---------------------|
+|1    |Rider taps View Current Request|
+|2    |Popup window displays showing whether request has been accepted, viewed, cost, pickup and destination locations. If a driver has been accepted, show map view of driver location|
+|3    |If Driver, Rider selects Call or email|
+|4    |Email with sepcified message is send to driver, or call is made to driver|
