@@ -141,7 +141,6 @@
 ### Test:
 * Try letting the driver click on an open request and check if the necessary information is displayed with respect to all parties involved in the request. 
 * Try letting the driver accept a request and try changing the rider's payment method (Should not be permitted). 
-* Try letting the driver go out and drive the dude and see if he gets paid? I dunno man. 
 
 ## **<a name="05.02.01"/>US 05.02.01</a>: As a driver, I want to view a list of things I have accepted that are pending, each request with its description, and locations.**
 ### Test:
