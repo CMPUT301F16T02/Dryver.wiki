@@ -24,8 +24,10 @@ Here you will find the release plan for the major use cases and user stories tha
 4. **EditAccountInfo**
 5. **RiderLookingForRide**
 6. **DriverLookingForRider**
+
 ***
-**Essential User Stories to be completed for part 4**
+
+**Essential User Stories to be completed for part 4**  
 * US 01.01.01
 * US 01.02.01
 * US 01.03.01
@@ -41,7 +43,9 @@ Here you will find the release plan for the major use cases and user stories tha
 * US 08.02.01
 * US 10.01.01
 * US 10.02.01
+
 ***
+
 * Unit testing for above use cases
 * Completed XML design according to UI layout completed in Part 2
 * Documentation (Javadocs) 
