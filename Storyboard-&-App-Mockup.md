@@ -1,4 +1,7 @@
 # Storyboard & App Mock-up
+## Diagram of Layout Flow; Summary of Major Dialogs (Subject to Change)
+![](http://i.imgur.com/ERqrogf.png)
+
 ##The storyboard presented here details:
 1. The user opening the app.
 2. Registering for a new account as rider.
