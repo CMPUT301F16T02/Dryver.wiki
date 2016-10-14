@@ -7,7 +7,9 @@
 [Use Case 4: DriverLookingForRider](#use_case_4)  
 [Use Case 5: DriverViewingAcceptances](#use_case_5)  
 [Use Case 6: RiderViewingCurrentRequestStatus](#use_case_6)   
-[Use Case 7: ViewPastRides](#use_case_5)  
+[Use Case 7: ViewPastRides](#use_case_7)
+[Use Case 8: ViewAccountInfo](#use_case_8)
+[Use Case 9: EditAccountInfo](#use_case_9)      
 
 
 ##<a name="use_case_1"/>Use Case 1</a>:
@@ -79,7 +81,7 @@
 |Trigger             |Select "Driver" after Login|
 |Preconditions       |Has Account|
 |Postconditions      |has found and transported rider to destination|
-|Exceptions          |No rider found, no payment method for rider, invalid pickup or dropoff destination, lost internet service, Rider cancels request, no valid requests found|
+|Exceptions          |No valid license, no rider found, no payment method for rider, invalid pickup or dropoff destination, lost internet service, Rider cancels request, no valid requests found|
 
 |      |Basic Flow:|
 |-----|---------------------|
@@ -147,3 +149,38 @@
 |2|User chooses the Rider tab or Driver tab|
 |3|New window appears showing past requests that have been accepted or canceled along with the total cost and time are also displayed.
 |4|If Driver, Rider taps on a past request/ride, a new view opens with details and map view.|
+
+##<a name="use_case_8"/>Use Case 8</a>:
+|Use Case Name       |ViewAccountInfo|
+|--------------------|------------------------------------------|
+|Participating Actors|User|
+|Goal                |View Accout Info|
+|Include             |Login|
+|Trigger             |User selects view past requests|
+|Preconditions       |Selected "Rider" or "Driver" after Login|
+|Postconditions      |Account Info Displayed Correctly|
+|Exceptions          |No history, lost internet service|
+
+||Basic Flow:|
+|-----|---------------------|
+|1|Rider taps options menu and selects account info|
+|2|Applications switches view to account info view.
+|3|Application posts request to server for info|
+|4|View displays info such as name, email, phone number, default payment method, and license number (smartly displaying sensitive info) Also had buttons for editing said fields|
+
+##<a name="use_case_9"/>Use Case 9</a>:
+|Use Case Name       |EditAccountInfo|
+|--------------------|------------------------------------------|
+|Participating Actors|Rider, Driver|
+|Goal                |Change Value in Account Info|
+|Include             |Login, ViewAccountInfo|
+|Trigger             |User selects edit button next to account info value|
+|Preconditions       ||
+|Postconditions      |Account info displayed again with correctly changed info|
+|Exceptions          |Invalid input|
+
+||Basic Flow:|
+|-----|---------------------|
+|1|User inputs new value, e.g. new pw for password, new email for email, new creditcard number etc... and submits it|
+|2|App validates input. Sends new verification for email change, check that creditcard is valid etc...|
+|3|Edit window closes, and account info is now displayed again with the changed value|
