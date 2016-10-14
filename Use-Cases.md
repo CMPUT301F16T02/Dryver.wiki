@@ -6,6 +6,8 @@
 [Use Case 3: DriverViewingAcceptances](#use_case_3)  
 [Use Case 4: RiderViewingCurrentRequestStatus](#use_case_4)  
 [Use Case 5: ViewPastRides](#use_case_5)  
+[Use Case 6: RiderReceivingAcceptedRideNotification](#use_case_6)  
+[Use Case 7: RiderCancelsRequest](#use_case_7)
 
 ##<a name="use_case_1"/>Use Case 1</a>:
 |Use Case Name       |RiderLookingForRide               |
@@ -103,3 +105,53 @@
 |2|User chooses the Rider tab or Driver tab|
 |3|New window appears showing past requests that have been accepted or canceled along with the total cost and time are also displayed.
 |4|If Driver, Rider taps on a past request/ride, a new view opens with details and map view.|
+
+##<a name="use_case_6"/>Use Case 6</a>:
+|Use Case Name       |RiderReceivingAcceptedRideNotification|
+|--------------------|------------------------------------------|
+|Participating Actors|Rider|
+|Goal                |Be notified when Driver accepts ride |
+|Trigger             |User has requested a ride|
+|Preconditions       |Has Account, Logged in , Selected "Rider" after Login|
+|Postconditions      |User is notified|
+|Exceptions          |Ride canceled by driver/rider, lost internet service|
+
+||Basic Flow:|
+|-----|---------------------|
+|1|Rider has app closed or open|
+|2|Driver accepts a existing ride request|
+|3|New notification appears on Rider's phone stating ride have been accepted.|
+
+##<a name="use_case_7"/>Use Case 7</a>:
+|Use Case Name       |RiderCancelsRequest|
+|--------------------|------------------------------------------|
+|Participating Actors|Rider, Driver|
+|Goal                |Rider cancels existing request |
+|Trigger             |Rider wants to cancel a request|
+|Preconditions       |Has Account, Logged in , Selected "Rider" after Login, Has open request for ride|
+|Postconditions      |Riders request is canceled, Driver is notified|
+|Exceptions          |Ride canceled by driver, lost internet service|
+
+||Basic Flow:|
+|-----|---------------------|
+|1|Rider decides to cancel request|
+|2|Rider views current open request|
+|3|Rider tapps on the cancel option|
+|4|Rider is prompted to confirm their choice|
+
+##<a name="use_case_8"/>Use Case 8</a>:
+|Use Case Name       |DriverCancelsRequest|
+|--------------------|------------------------------------------|
+|Participating Actors|Rider, Driver|
+|Goal                |Driver cancels existing accepted request |
+|Trigger             |Driver wants to cancel a request|
+|Preconditions       |Has Account, Logged in , Selected "Driver" after Login, Has open request for ride|
+|Postconditions      |Driver pickup request is canceled, Rider is notified|
+|Exceptions          |Ride canceled by Rider, lost internet service|
+
+||Basic Flow:|
+|-----|---------------------|
+|1|Driver decides to cancel request|
+|2|Driver views current open request|
+|3|Driver tapps on the cancel option|
+|4|Driver is prompted to confirm their choice|
