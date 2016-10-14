@@ -1,16 +1,20 @@
 #Use Cases
 
 ### [Use Cases](#use_case_1)
-[Use Case 1: CreateAccount](#use_case_1)  
-[Use Case 2: Login](#use_case_2)  
-[Use Case 3: RiderLookingForRide](#use_case_3)  
-[Use Case 4: DriverLookingForRider](#use_case_4)  
-[Use Case 5: DriverViewingAcceptances](#use_case_5)  
-[Use Case 6: RiderViewingCurrentRequestStatus](#use_case_6)   
+<<<<<<< HEAD
+[Use Case 1: RiderLookingForRide](#use_case_1)  
+[Use Case 2: DriverLookingForRider](#use_case_2)  
+[Use Case 3: DriverViewingAcceptances](#use_case_3)  
+[Use Case 4: RiderViewingCurrentRequestStatus](#use_case_4)  
+[Use Case 5: ViewPastRides](#use_case_5)  
+[Use Case 6: RiderViewingCurrentRequestStatus](#use_case_6)  
 [Use Case 7: ViewPastRides](#use_case_7)
-[Use Case 8: ViewAccountInfo](#use_case_8)
-[Use Case 9: EditAccountInfo](#use_case_9)      
-
+[Use Case 8: RiderReceivingAcceptedRideNotification](#use_case_8)
+[Use Case 9: RiderCancelsRequest](#use_case_9)
+[Use Case 10: DriverCancelsRequest](#use_case_10)
+[Use Case 11: ViewAccountInfo](#use_case_11)
+[Use Case 12: EditAccountInfo](#use_case_12)
+     
 
 ##<a name="use_case_1"/>Use Case 1</a>:
 |Use Case Name       |CreateAccount|
@@ -150,7 +154,58 @@
 |3|New window appears showing past requests that have been accepted or canceled along with the total cost and time are also displayed.
 |4|If Driver, Rider taps on a past request/ride, a new view opens with details and map view.|
 
+
 ##<a name="use_case_8"/>Use Case 8</a>:
+|Use Case Name       |RiderReceivingAcceptedRideNotification|
+|--------------------|------------------------------------------|
+|Participating Actors|Rider|
+|Goal                |Be notified when Driver accepts ride |
+|Trigger             |User has requested a ride|
+|Preconditions       |Has Account, Logged in , Selected "Rider" after Login|
+|Postconditions      |User is notified|
+|Exceptions          |Ride canceled by driver/rider, lost internet service|
+
+||Basic Flow:|
+|-----|---------------------|
+|1|Rider has app closed or open|
+|2|Driver accepts a existing ride request|
+|3|New notification appears on Rider's phone stating ride have been accepted.|
+
+##<a name="use_case_9"/>Use Case 9</a>:
+|Use Case Name       |RiderCancelsRequest|
+|--------------------|------------------------------------------|
+|Participating Actors|Rider, Driver|
+|Goal                |Rider cancels existing request |
+|Trigger             |Rider wants to cancel a request|
+|Preconditions       |Has Account, Logged in , Selected "Rider" after Login, Has open request for ride|
+|Postconditions      |Riders request is canceled, Driver is notified|
+|Exceptions          |Ride canceled by driver, lost internet service|
+
+||Basic Flow:|
+|-----|---------------------|
+|1|Rider decides to cancel request|
+|2|Rider views current open request|
+|3|Rider tapps on the cancel option|
+|4|Rider is prompted to confirm their choice|
+
+##<a name="use_case_10"/>Use Case 10</a>:
+|Use Case Name       |DriverCancelsRequest|
+|--------------------|------------------------------------------|
+|Participating Actors|Rider, Driver|
+|Goal                |Driver cancels existing accepted request |
+|Trigger             |Driver wants to cancel a request|
+|Preconditions       |Has Account, Logged in , Selected "Driver" after Login, Has open request for ride|
+|Postconditions      |Driver pickup request is canceled, Rider is notified|
+|Exceptions          |Ride canceled by Rider, lost internet service|
+
+||Basic Flow:|
+|-----|---------------------|
+|1|Driver decides to cancel request|
+|2|Driver views current open request|
+|3|Driver tapps on the cancel option|
+|4|Driver is prompted to confirm their choice|
+
+##<a name="use_case_11"/>Use Case 11</a>:
 |Use Case Name       |ViewAccountInfo|
 |--------------------|------------------------------------------|
 |Participating Actors|User|
@@ -168,7 +223,7 @@
 |3|Application posts request to server for info|
 |4|View displays info such as name, email, phone number, default payment method, and license number (smartly displaying sensitive info) Also had buttons for editing said fields|
 
-##<a name="use_case_9"/>Use Case 9</a>:
+##<a name="use_case_12"/>Use Case 12</a>:
 |Use Case Name       |EditAccountInfo|
 |--------------------|------------------------------------------|
 |Participating Actors|Rider, Driver|
@@ -184,3 +239,4 @@
 |1|User inputs new value, e.g. new pw for password, new email for email, new creditcard number etc... and submits it|
 |2|App validates input. Sends new verification for email change, check that creditcard is valid etc...|
 |3|Edit window closes, and account info is now displayed again with the changed value|
+
