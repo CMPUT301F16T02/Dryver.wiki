@@ -6,13 +6,11 @@
 [Use Case 3: DriverViewingAcceptances](#use_case_3)  
 [Use Case 4: RiderViewingCurrentRequestStatus](#use_case_4)  
 [Use Case 5: ViewPastRides](#use_case_5)  
-[Use Case 6: RiderViewingCurrentRequestStatus](#use_case_6)  
-[Use Case 7: ViewPastRides](#use_case_7)  
-[Use Case 8: RiderReceivingAcceptedRideNotification](#use_case_8)  
-[Use Case 9: RiderCancelsRequest](#use_case_9)  
-[Use Case 10: DriverCancelsRequest](#use_case_10)  
-[Use Case 11: ViewAccountInfo](#use_case_11)  
-[Use Case 12: EditAccountInfo](#use_case_12)  
+[Use Case 6: RiderReceivingAcceptedRideNotification](#use_case_6)  
+[Use Case 7: RiderCancelsRequest](#use_case_7)  
+[Use Case 8: DriverCancelsRequest](#use_case_8)  
+[Use Case 9: ViewAccountInfo](#use_case_9)  
+[Use Case 10: EditAccountInfo](#use_case_10)  
      
 
 ##<a name="use_case_1"/>Use Case 1</a>:
@@ -116,7 +114,7 @@
 |2    |Driver selects a request to view more details|
 |3    |View changes to specific acceptance showing cost, locations, etc...|
 
-##<a name="use_case_6"/>Use Case 4</a>:
+##<a name="use_case_4"/>Use Case 4</a>:
 |Use Case Name       |RiderViewingCurrentRequestStatus|
 |--------------------|------------------------------------------|
 |Participating Actors|Rider|
@@ -134,7 +132,7 @@
 |3    |If Driver, Rider selects Call or email|
 |4    |Email with sepcified message is send to driver, or call is made to driver|
 
-##<a name="use_case_7"/>Use Case 7</a>:
+##<a name="use_case_5"/>Use Case 5</a>:
 |Use Case Name       |ViewPastRides|
 |--------------------|------------------------------------------|
 |Participating Actors|Rider, Driver|
@@ -152,7 +150,7 @@
 |3|New window appears showing past requests that have been accepted or canceled along with the total cost and time are also displayed.
 |4|If Driver, Rider taps on a past request/ride, a new view opens with details and map view.|
 
-##<a name="use_case_8"/>Use Case 8</a>:
+##<a name="use_case_6"/>Use Case 6</a>:
 |Use Case Name       |RiderReceivingAcceptedRideNotification|
 |--------------------|------------------------------------------|
 |Participating Actors|Rider|
@@ -168,7 +166,7 @@
 |2|Driver accepts a existing ride request|
 |3|New notification appears on Rider's phone stating ride have been accepted.|
 
-##<a name="use_case_9"/>Use Case 9</a>:
+##<a name="use_case_7"/>Use Case 7</a>:
 |Use Case Name       |RiderCancelsRequest|
 |--------------------|------------------------------------------|
 |Participating Actors|Rider, Driver|
@@ -185,7 +183,7 @@
 |3|Rider tapps on the cancel option|
 |4|Rider is prompted to confirm their choice|
 
-##<a name="use_case_10"/>Use Case 10</a>:
+##<a name="use_case_8"/>Use Case 8</a>:
 |Use Case Name       |DriverCancelsRequest|
 |--------------------|------------------------------------------|
 |Participating Actors|Rider, Driver|
@@ -202,7 +200,7 @@
 |3|Driver tapps on the cancel option|
 |4|Driver is prompted to confirm their choice|
 
-##<a name="use_case_11"/>Use Case 11</a>:
+##<a name="use_case_9"/>Use Case 9</a>:
 |Use Case Name       |ViewAccountInfo|
 |--------------------|------------------------------------------|
 |Participating Actors|User|
@@ -220,7 +218,7 @@
 |3|Application posts request to server for info|
 |4|View displays info such as name, email, phone number, default payment method, and license number (smartly displaying sensitive info) Also had buttons for editing said fields|
 
-##<a name="use_case_12"/>Use Case 12</a>:
+##<a name="use_case_10"/>Use Case 10</a>:
 |Use Case Name       |EditAccountInfo|
 |--------------------|------------------------------------------|
 |Participating Actors|Rider, Driver|
