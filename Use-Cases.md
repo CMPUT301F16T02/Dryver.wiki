@@ -5,7 +5,7 @@
 [Use Case 2: DriverLookingForRider](#use_case_2)  
 [Use Case 3: DriverViewingAcceptances](#use_case_3)  
 [Use Case 4: RiderViewingCurrentRequestStatus](#use_case_4)  
-[Use Case 5: ViewPastrides](#use_case_5)  
+[Use Case 5: ViewPastRides](#use_case_5)  
 
 ##<a name="use_case_1"/>Use Case 1</a>:
 |Use Case Name       |RiderLookingForRide               |
@@ -88,7 +88,7 @@
 
 
 ##<a name="use_case_5"/>Use Case 5</a>:
-|Use Case Name       |RiderViewingCurrentRequestStatus|
+|Use Case Name       |ViewPastRides|
 |--------------------|------------------------------------------|
 |Participating Actors|Rider, Driver|
 |Goal                |View all past requests|
