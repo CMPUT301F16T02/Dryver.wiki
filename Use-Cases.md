@@ -1,7 +1,6 @@
 #Use Cases
 
 ### [Use Cases](#use_case_1)
-<<<<<<< HEAD
 [Use Case 1: RiderLookingForRide](#use_case_1)  
 [Use Case 2: DriverLookingForRider](#use_case_2)  
 [Use Case 3: DriverViewingAcceptances](#use_case_3)  
