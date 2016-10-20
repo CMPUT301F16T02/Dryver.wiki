@@ -258,7 +258,6 @@
 |2    |Driver selects a request to view more details|
 |3    |Editing options are greyed out, as the driver is offline|
 
-TODO:
 ##<a name="use_case_14"/>Use Case 14</a>:
 |Use Case Name       |RiderViewingRequestsOffline|
 |---|---|
@@ -271,10 +270,10 @@ TODO:
 |Exceptions          |No requests found|
 
 |     |Basic Flow:|
-|-----|---------------------|
-|1    ||
+|---|---|
+|1  |Rider selects t oview their requests|
+|2  |All of the Rider's requests since they disconnected are displayed|
 
-TODO:
 ##<a name="use_case_15"/>Use Case 15</a>:
 |Use Case Name       |RiderSendingRequestOffline|
 |---|---|
@@ -283,14 +282,16 @@ TODO:
 |Include             |Login| 
 |Trigger             |Select view all requests|
 |Preconditions       |"Rider" selected after Login, Rider has Lost Internet Connection|
-|Postconditions      |Correct data displayed|
+|Postconditions      |Request queued until reconnect, Request sent on reconnect, never reconnect|
 |Exceptions          ||
 
-|     |Basic Flow:|
-|-----|---------------------|
-|1    ||
+|   |Basic Flow:|
+|---|---|
+|1  |Rider selects to send request|
+|2  |App communicates to the rider that they are offline, and that the request will be sent when they reconnect|
+|3  |User enters request info, then submits it|
+|4  |When the rider reconnects, request is sent| 
 
-TODO:
 ##<a name="use_case_16"/>Use Case 16</a>:
 |Use Case Name       |DriverAcceptingRequestOffline|
 |---|---|
@@ -300,8 +301,12 @@ TODO:
 |Trigger             |Driver Selects To Accept Request|
 |Preconditions       |"Driver" selected after Login, Driver has Lost Internet Connection|
 |Postconditions      |Correct data displayed|
-|Exceptions          |No requests found|
+|Exceptions          |No requests found, Already accepted on reconnect, never reconnects|
 
-|     |Basic Flow:|
-|-----|---------------------|
-|1    ||
+|   |Basic Flow:|
+|---|---|
+|1  |Driver selects to view requests, it only displays ones since disconnect|
+|2  |Driver selects to accept a request|
+|3  |App queues acceptance to be sent on reconnect|
+|4  |App reconnects|
+|5  |Acceptance sent|
