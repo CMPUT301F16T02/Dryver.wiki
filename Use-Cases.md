@@ -13,7 +13,11 @@
 [Use Case 10: DriverCancelsRequest](#use_case_10)  
 [Use Case 11: ViewAccountInfo](#use_case_11)  
 [Use Case 12: EditAccountInfo](#use_case_12)  
-     
+[Use Case 13: DriverViewingAcceptancesOffline](#use_case_13)  
+[Use Case 14: RiderViewingRequestsOffline](#use_case_14)  
+[Use Case 15: RiderSendingRequestOffline](#use_case_15)  
+[Use Case 16: DriverAcceptingRequestOffline](#use_case_16)  
+
 
 ##<a name="use_case_1"/>Use Case 1</a>:
 |Use Case Name       |CreateAccount|
@@ -100,12 +104,12 @@
 |9    |Driver confirms payment was received|
 
 ##<a name="use_case_5"/>Use Case 5</a>:
-|Use Case Name       |DriverViewingAcceptances                |
+|Use Case Name       |DriverViewingAcceptances|
 |--------------------|------------------------------------------|
 |Participating Actors|Driver|
 |Goal                |View all requests and relevant info|
 |Include             |Login| 
-|Trigger             |Select view all acceptances               |
+|Trigger             |Select view all acceptances|
 |Preconditions       |"Driver" selected after Login|
 |Postconditions      |Correct data displayed|
 |Exceptions          |No acceptances found|
@@ -237,3 +241,67 @@
 |2|App validates input. Sends new verification for email change, check that creditcard is valid etc...|
 |3|Edit window closes, and account info is now displayed again with the changed value|
 
+##<a name="use_case_13"/>Use Case 13</a>:
+|Use Case Name       |DriverViewingAcceptancesOffline|
+|---|---|
+|Participating Actors|Driver|
+|Goal                |View all requests and relevant info|
+|Include             |Login| 
+|Trigger             |Select view all acceptances|
+|Preconditions       |"Driver" selected after Login, Driver has Lost Internet Connection|
+|Postconditions      |Correct data displayed|
+|Exceptions          |No acceptances found|
+
+|     |Basic Flow:|
+|-----|---------------------|
+|1    |A popup window appears listing all acceptances that the driver had at time of disconnect, Offline Tag is Visible|
+|2    |Driver selects a request to view more details|
+|3    |Editing options are greyed out, as the driver is offline|
+
+TODO:
+##<a name="use_case_14"/>Use Case 14</a>:
+|Use Case Name       |RiderViewingRequestsOffline|
+|---|---|
+|Participating Actors|Rider|
+|Goal                |View all requests and relevant info|
+|Include             |Login| 
+|Trigger             |Select view all requests|
+|Preconditions       |"Rider" selected after Login, Rider has Lost Internet Connection|
+|Postconditions      |Correct data displayed|
+|Exceptions          |No requests found|
+
+|     |Basic Flow:|
+|-----|---------------------|
+|1    ||
+
+TODO:
+##<a name="use_case_15"/>Use Case 15</a>:
+|Use Case Name       |RiderSendingRequestOffline|
+|---|---|
+|Participating Actors|Rider|
+|Goal                |View all requests and relevant info|
+|Include             |Login| 
+|Trigger             |Select view all requests|
+|Preconditions       |"Rider" selected after Login, Rider has Lost Internet Connection|
+|Postconditions      |Correct data displayed|
+|Exceptions          ||
+
+|     |Basic Flow:|
+|-----|---------------------|
+|1    ||
+
+TODO:
+##<a name="use_case_16"/>Use Case 16</a>:
+|Use Case Name       |DriverAcceptingRequestOffline|
+|---|---|
+|Participating Actors|Driver|
+|Goal                |View all requests and relevant info|
+|Include             |Login| 
+|Trigger             |Driver Selects To Accept Request|
+|Preconditions       |"Driver" selected after Login, Driver has Lost Internet Connection|
+|Postconditions      |Correct data displayed|
+|Exceptions          |No requests found|
+
+|     |Basic Flow:|
+|-----|---------------------|
+|1    ||
