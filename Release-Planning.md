@@ -4,7 +4,6 @@
 
 Here you will find the release plan for the major use cases and user stories that need to be done for project part 4, and what will be deferred until later for project part 5.
 
-
 ## What to get done before *Part 3* (October 24, 2016):
 
 * UML Diagram
@@ -16,6 +15,13 @@ Here you will find the release plan for the major use cases and user stories tha
 ### If time permits:
 * Code the XML according to the app's UI design 
 
+### Weekly Release Plan Before Part 3:
+* **October 17 - October 24**
+* UML Diagram
+* Address TA feedback and concerns 
+
+***
+
 ## What to get done before *Part 4* (November 14, 2016):
 ### Produce working prototype for use cases:
 1. **CreateAccount**
@@ -24,8 +30,6 @@ Here you will find the release plan for the major use cases and user stories tha
 4. **EditAccountInfo**
 5. **RiderLookingForRide**
 6. **DriverLookingForRider**
-
-***
 
 **Essential User Stories to be completed for part 4**  
 * US 01.01.01
@@ -54,7 +58,12 @@ Here you will find the release plan for the major use cases and user stories tha
 ### If time permits:
 Any parts delegated to part 5
 
-## Part 5
+### Weekly Release Plan Before Part 4:
+* **October 24 - October 31**
+* **October 31 - November 7**
+* **November 7 - November 14**
+
+## What to get done before *Part 5* (November 28, 2016):
 
 **Essential User Stories to be completed for part 5**  
 * US 01.05.01
@@ -67,3 +76,7 @@ Any parts delegated to part 5
 * US 08.03.01
 * US 08.04.01
 
+
+### Weekly Release Plan Before Part 5:
+* **November 14 - November 21**
+* **November 21 - November 28**
