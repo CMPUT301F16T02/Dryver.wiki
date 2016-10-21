@@ -48,8 +48,6 @@ Here you will find the release plan for the major use cases and user stories tha
 * US 10.01.01
 * US 10.02.01
 
-***
-
 * Unit testing for above use cases
 * Completed XML design according to UI layout completed in Part 2
 * Documentation (Javadocs) 
@@ -62,6 +60,8 @@ Any parts delegated to part 5
 * **October 24 - October 31**
 * **October 31 - November 7**
 * **November 7 - November 14**
+
+***
 
 ## What to get done before *Part 5* (November 28, 2016):
 
