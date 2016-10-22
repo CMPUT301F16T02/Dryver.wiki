@@ -58,7 +58,19 @@ Any parts delegated to part 5
 
 ### Weekly Release Plan Before Part 4:
 * **October 24 - October 31**
+* US 01.02.01
+* US 01.04.01
+* US 02.01.01
+* US 03.01.01
+* US 08.01.01
+* US 08.02.01
+
 * **October 31 - November 7**
+* US 01.01.01
+* US 01.06.01
+* US 10.01.01
+* US 10.02.01
+
 * **November 7 - November 14**
 
 ***
