@@ -14,3 +14,12 @@ any libraries or APIs we use such as ElasticSearch, Google Maps, etc...
 
 [Mark Down Cheet Sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * Useful reference for making changes to the wiki
+
+[ElasticSearch Java API Documentation](https://www.elastic.co/guide/en/elasticsearch/client/java-api/current/index.html)
+* Link to the ElasticSearch API index page
+
+[Android API Documentation](https://developer.android.com/reference/packages.html)
+* Link to the Android API index page
+
+[Google Maps API Documentation](https://developers.google.com/maps/documentation/android-api/start)
+* Link to the Google Maps API / getting started page
