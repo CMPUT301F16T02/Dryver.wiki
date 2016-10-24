@@ -7,3 +7,10 @@
 * **Request**: A single request that can be owned by a rider
 * **Requests**: A single or list of accepted agreements between a driver and a rider that includes all necessary information for the pick-up and delivery
 * **Rides**: A single snap-shotted instance of a Request that has only one Rider and only one Driver who have both agreed for the pick-up delviery process
+
+# **Developer Resources**  
+This section is meant to help organize useful resources for project development. Stuff like links to guides or documentation for
+any libraries or APIs we use such as ElasticSearch, Google Maps, etc...  
+
+[Mark Down Cheet Sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+* Useful reference for making changes to the wiki
