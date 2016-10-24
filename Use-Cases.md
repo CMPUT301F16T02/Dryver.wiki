@@ -17,6 +17,10 @@
 [Use Case 14: RiderViewingRequestsOffline](#use_case_14)  
 [Use Case 15: RiderSendingRequestOffline](#use_case_15)  
 [Use Case 16: DriverAcceptingRequestOffline](#use_case_16)  
+[Use Case 17: RiderViewsProfileForPossibleDrivers](#use_case_17)  
+[Use Case 18: DriverViewsProfileForAcceptedDriver](#use_case_18)  
+[Use Case 19: RiderPhonesDriver](#use_case_19)  
+[Use Case 20: RiderEmailsDriver](#use_case_20)  
 
 
 ##<a name="use_case_1"/>Use Case 1</a>:
@@ -310,3 +314,71 @@
 |3  |App queues acceptance to be sent on reconnect|
 |4  |App reconnects|
 |5  |Acceptance sent|
+
+##<a name="use_case_17"/>Use Case 17</a>:
+|Use Case Name       |RiderViewsProfileForPossibleDrivers|
+|---|---|
+|Participating Actors|Driver|
+|Goal                |View unnacepted driver's profile|
+|Include             |Login, Selected Rider| 
+|Trigger             |Select request to view drivers|
+|Preconditions       |Has made request, request has been accepted|
+|Postconditions      |Correct data displayed|
+|Exceptions          ||
+
+|   |Basic Flow:|
+|---|---|
+|1  |List of possible drivers appears|
+|2  |Rider selects driver to view profile for|
+|3  |App displays profile with contact info|
+
+##<a name="use_case_18"/>Use Case 18</a>:
+|Use Case Name       |DriverViewsProfileForAcceptedDriver|
+|---|---|
+|Participating Actors|Driver|
+|Goal                |View all requests and relevant info|
+|Include             |Login| 
+|Trigger             |Select request to view drivers|
+|Preconditions       |Selected Rider, Has made request, request has been accepted, has accepted a driver|
+|Postconditions      |Correct data displayed|
+|Exceptions          ||
+
+|   |Basic Flow:|
+|---|---|
+|1  |Select request|
+|2  |Select to view driver's profile|
+|3  |App displays contact info|
+
+##<a name="use_case_19"/>Use Case 19</a>:
+|Use Case Name       |RiderPhonesDriver|
+|---|---|
+|Participating Actors|Rider, Driver|
+|Goal                |Phone Driver|
+|Include             |RiderViewsProfileForPossibleDrivers| 
+|Trigger             |Select request to view drivers|
+|Preconditions       |Has made request, request has been accepted|
+|Postconditions      |Correct data displayed|
+|Exceptions          ||
+
+|   |Basic Flow:|
+|---|---|
+|1  |Select phone number|
+|2  |Select call|
+|3  |App connects opens native call/phone app with phone number filled in|
+
+##<a name="use_case_20"/>Use Case 20</a>:
+|Use Case Name       |RiderEmailsDriver|
+|---|---|
+|Participating Actors|Rider, Driver|
+|Goal                |Send email to Driver|
+|Include             |RiderViewsProfileForPossibleDrivers| 
+|Trigger             |Select request to view drivers|
+|Preconditions       |Has made request, request has been accepted|
+|Postconditions      |Email sent|
+|Exceptions          ||
+
+|   |Basic Flow:|
+|---|---|
+|1  |Select driver's email address|
+|2  |Select send mail|
+|3  |Compose emial and send it from tied email address|
