@@ -1,7 +1,9 @@
 # Storyboard & App Mock-up
 ## Diagram of Layout Flow; Summary of Major Dialogs (Subject to Change)
 ![](http://i.imgur.com/ERqrogf.png)
+[View Source ](http://i.imgur.com/ERqrogf.png)
 ![](http://i.imgur.com/YNJJt7X.jpg)
+[View Source ](http://i.imgur.com/YNJJt7X.jpg)
 
 ##The storyboard presented here details:
 1. The user opening the app.
