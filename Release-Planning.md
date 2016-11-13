@@ -33,20 +33,48 @@ Here you will find the release plan for the major use cases and user stories tha
 
 **Essential User Stories to be completed for part 4**  
 * US 01.01.01
+* As a rider, I want to request rides between two locations.
+
 * US 01.02.01
+* As a rider, I want to see current requests I have open.
+
 * US 01.03.01
+* As a rider, I want to be notified if my request is accepted.
+
 * US 01.04.01
+* As a rider, I want to cancel requests.
+
 * US 01.06.01
+* As a rider, I want an estimate of a fair fare to offer to drivers.
+
 * US 01.07.01
+* As a rider, I want to confirm the completion of a request and enable payment.
+
 * US 02.01.01
+* As a rider or driver, I want to see the status of a request that I am involved in
+
 * US 03.01.01
+* As a user, I want a profile with a unique username and my contact information.
+
 * US 05.01.01
+* As a driver,  I want to accept a request I agree with and accept that offered payment upon completion.
+
 * US 05.03.01
+* As a driver, I want to see if my acceptance was accepted.
+
 * US 05.04.01
+* As a driver, I want to be notified if my ride offer was accepted.
+
 * US 08.01.01
+* As an driver, I want to see requests that I already accepted while offline.
+
 * US 08.02.01
+* As a rider, I want to see requests that I have made while offline.
+
 * US 10.01.01
+* As a rider, I want to specify a start and end geo locations on a map for a request.
 * US 10.02.01
+* As a driver, I want to view start and end geo locations on a map for a request.
 
 * Unit testing for above use cases
 * Completed XML design according to UI layout completed in Part 2
