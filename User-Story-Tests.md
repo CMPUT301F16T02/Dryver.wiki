@@ -138,6 +138,12 @@
 * Try clicking on an user in the context of a request (In a list of drivers, or a rider who created the request) and see if the correct information is displayed.
 * Change the user's profile and attempt clicking on the user again to see if the changes are reflected. 
 
+## **<a name="03.04.01"/>US 03.04.01</a>: As a driver, in my profile I can provide details about the vehicle I drive.**
+###Test:
+* Create a new driver profile.
+* Input desired vehicle properties in the creation option.
+* Check the created driver's vehicle description for equality.
+
 # <a name="searching_l"/>Searching</a>
 
 ## **<a name="04.01.01"/>US 04.01.01</a>: As a driver, I want to browse and search for open requests by geo-location.**
@@ -155,6 +161,11 @@
 * Try letting the driver search by status of request. 
 * Try letting the driver search by method of payment. 
 * Try letting the driver search by all, or blank. 
+
+## **<a name="04.03.01"/>US 04.03.01</a>: As a driver, I should be able to filter request searches by price per KM and price.**
+###Test:
+* TODO
+
 
 # <a name="accepting_l"/>Accepting</a>
 
