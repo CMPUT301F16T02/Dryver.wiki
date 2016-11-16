@@ -8,7 +8,10 @@
 [US 01.05.01](#01.05.01)  
 [US 01.06.01](#01.06.01)  
 [US 01.07.01](#01.07.01)  
-[US 01.08.01](#01.08.01)  
+[US 01.08.01](#01.08.01)
+[US 01.09.01](#01.09.01)
+[US 01.10.01](#01.10.01)
+[US 01.11.01](#01.11.01)  
 ### [Status](#status_l)
 [US 02.01.01](#02.01.01)  
 ### [User Profile](#profile_l)
@@ -86,6 +89,24 @@
 * Let more drivers accept an open request, check the list size.
 * Then, Let some drivers cancel their acceptance, check the list size.  
 * Try interacting with the list and see if the driver's profile opens up when their spot is clicked.
+
+## **<a name="01.09.01"/>US 01.09.01</a>: As a rider, I should see a description of the driver's vehicle.**
+###Test:
+* Enter a sample driver's vehicle description
+* Accept a request from the sample driver
+* Check to see if the description matches the sample driver
+
+## **<a name="01.10.01"/>US 01.10.01</a>: As a rider, I want to see some summary rating of the drivers who accepted my offer.**
+###Test:
+* Create a sample list of drivers with a given rating and summary.
+* Check to see if the summary list is accurate.
+
+## **<a name="01.11.01"/>US 01.11.01</a>: As a rider, I want to rate a driver for his/her service (1-5).**
+###Test:
+* Accept a ride from a driver
+* Upon completion the rating activity should be available.
+* Check the driver to see if the rating completed properly
+
 
 # <a name="status_l"/>Status</a>
 
