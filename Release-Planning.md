@@ -96,7 +96,7 @@ Any parts delegated to part 5
 * ~~US 08.02.01~~
 * **October 31 - November 7**
 * ~~US 01.01.01~~
-* US 01.06.01
+* ~~US 01.06.01~~
 * ~~US 10.01.01~~
 * US 10.02.01
 * **November 7 - November 14**
