@@ -97,14 +97,14 @@ Any parts delegated to part 5
 * **October 31 - November 7**
 * ~~US 01.01.01~~
 * US 01.06.01
-* US 10.01.01
+* ~~US 10.01.01~~
 * US 10.02.01
 * **November 7 - November 14**
-* US 01.03.01
+* ~~US 01.03.01~~ TEST THIS PLEASE
 * US 01.07.01
 * ~~US 05.01.01~~
-* US 05.03.01
-* US 05.04.01
+* ~~US 05.03.01~~
+* ~~US 05.04.01~~ TEST THIS PLEASE
 
 ***
 
@@ -112,9 +112,9 @@ Any parts delegated to part 5
 
 **Essential User Stories to be completed for part 5**  
 * ~~US 01.05.01~~
-* US 01.08.01
+* ~~US 01.08.01~~
 * ~~US 03.02.01~~
-* US 03.03.01
+* ~~US 03.03.01~~
 * US 04.01.01
 * US 04.02.01
 * US 05.02.01
