@@ -10,7 +10,7 @@
 
 # **Developer Resources**  
 This section is meant to help organize useful resources for project development. Stuff like links to guides or documentation for
-any libraries or APIs we use such as ElasticSearch, Google Maps, etc...  
+any libraries or APIs we use such as ElasticSearch, Google Maps, Espresso, JUnit
 
 [Mark Down Cheet Sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * Useful reference for making changes to the wiki
@@ -18,8 +18,17 @@ any libraries or APIs we use such as ElasticSearch, Google Maps, etc...
 [ElasticSearch Java API Documentation](https://www.elastic.co/guide/en/elasticsearch/client/java-api/current/index.html)
 * Link to the ElasticSearch API index page
 
+[Jest-Droid](https://github.com/searchbox-io/Jest/tree/master/jest)
+* Link to Jest repository on GitHub with documentation
+
 [Android API Documentation](https://developer.android.com/reference/packages.html)
 * Link to the Android API index page
 
 [Google Maps API Documentation](https://developers.google.com/maps/documentation/android-api/start)
-* Link to the Google Maps API / getting started page
+* Link to the Google Maps API / getting started page  
+
+[Espresso](https://google.github.io/android-testing-support-library/docs/espresso/)
+* Link to the Espresso documentation
+
+[JUnit v4.12](http://junit.org/junit4/index.html)
+* Link to JUnit
