@@ -1,9 +1,16 @@
 # Release Planning
 
+#### Overview:
+ - [Part 3](#part3)
+ - [Part 4](#part4)
+ - [Part 5](#part5)
+ - [Part 6](#part6)
+
 **We will be using GitHub Issues for delegation and setting deadlines of individual tasks / subtasks.**
 
-Here you will find the release plan for the major use cases and user stories that need to be done for project part 4, and what will be deferred until later for project part 5.
+Here you will find the release plan for the major use cases and user stories that need to be done for the project.
 
+# <a name="part3"></a> Part 3 
 ## What to get done before *Part 3* (October 24, 2016):
 
 * UML Diagram
@@ -21,6 +28,8 @@ Here you will find the release plan for the major use cases and user stories tha
 * Address TA feedback and concerns 
 
 ***
+
+# <a name="part4"></a> Part 4 
 
 ## What to get done before *Part 4* (November 14, 2016):
 ### Produce working prototype for use cases:
@@ -108,6 +117,8 @@ Any parts delegated to part 5
 
 ***
 
+# <a name="part5"></a> Part 5 
+
 ## What to get done before *Part 5* (November 28, 2016):
 
 **Essential User Stories to be completed for part 5**  
@@ -158,6 +169,9 @@ As a driver, I should be able to search by address or nearby an address.
 * **November 14 - November 21**
 * **November 21 - November 28**
 
+***
+
+# <a name="part6"></a> Part 6 
 
 ### Release plan for Part 6:
 Below are some requirements we would implement, given a 6th iteration of the project.
@@ -173,5 +187,4 @@ Requests:
 
 UI:
  - Add styling and design to the UI for better look and feel.
-
 
