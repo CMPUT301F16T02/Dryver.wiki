@@ -5,7 +5,7 @@
 [Use Case 2: Login](#use_case_2)  
 [Use Case 3: RiderLookingForRide](#use_case_3)  
 [Use Case 4: DriverLookingForRider](#use_case_4)  
-[Use Case 5: DriverViewingAcceptances](#use_case_5)  
+[Use Case 5: DriverViewingRequests](#use_case_5)  
 [Use Case 6: RiderViewingCurrentRequestStatus](#use_case_6)  
 [Use Case 7: ViewPastRides](#use_case_7)  
 [Use Case 8: RiderReceivingAcceptedRideNotification](#use_case_8)  
@@ -21,7 +21,8 @@
 [Use Case 18: DriverViewsProfileForAcceptedDriver](#use_case_18)  
 [Use Case 19: RiderPhonesDriver](#use_case_19)  
 [Use Case 20: RiderEmailsDriver](#use_case_20)  
-
+[Use Case 21: RiderRatingDriver](#use_case_21)  
+[Use Case 22: DriverSearchingForRequests](#use_case_22)  
 
 ##<a name="use_case_1"/>Use Case 1</a>:
 |Use Case Name       |CreateAccount|
@@ -108,7 +109,7 @@
 |9    |Driver confirms payment was received|
 
 ##<a name="use_case_5"/>Use Case 5</a>:
-|Use Case Name       |DriverViewingAcceptances|
+|Use Case Name       |DriverViewingRequests|
 |--------------------|------------------------------------------|
 |Participating Actors|Driver|
 |Goal                |View all requests and relevant info|
@@ -232,7 +233,7 @@
 |Use Case Name       |EditAccountInfo|
 |--------------------|------------------------------------------|
 |Participating Actors|Rider, Driver|
-|Goal                |Change Value in Account Info|
+|Goal                |Change Value in Account Info (New requirement: Driver can add his/her vehicle)|
 |Include             |Login, ViewAccountInfo|
 |Trigger             |User selects edit button next to account info value|
 |Preconditions       ||
@@ -320,7 +321,7 @@
 |---|---|
 |Participating Actors|Driver|
 |Goal                |View unnacepted driver's profile|
-|Include             |Login, Selected Rider| 
+|Include             |Login, Selected Rider, Driver Rating, Vehicle Description| 
 |Trigger             |Select request to view drivers|
 |Preconditions       |Has made request, request has been accepted|
 |Postconditions      |Correct data displayed|
@@ -382,3 +383,39 @@
 |1  |Select driver's email address|
 |2  |Select send mail|
 |3  |Compose emial and send it from tied email address|
+
+# NEW REQUIREMENTS
+##<a name="use_case_21"/>Use Case 21</a>:
+|Use Case Name       |RiderRatingDriver|
+|--------------------|------------------------------------------|
+|Participating Actors|Rider|
+|Goal                |Rider rates driver|
+|Trigger             |Rider selects views completed request|
+|Include             |RiderViewsProfileForPossibleDrivers|
+|Preconditions       |Completed a request with a driver|
+|Postconditions      |Rider gives the driver a rating|
+|Exceptions          |lost internet service|
+
+|     |Basic Flow:|
+|-----|---------------------|
+|1    |Rider taps View Completed Request|
+|2    |Popup window displays detail regarding the finished request|
+|3    |Rider selects the driver's profile|
+|4    |Rider gives the driver a rating|
+
+##<a name="use_case_22"/>Use Case 22</a>:
+|Use Case Name       |DriverSearchingForRequests|
+|--------------------|------------------------------------------|
+|Participating Actors|Driver|
+|Goal                |Driver searches for request based on keyword|
+|Trigger             |Driver selects the parameter for search (Geo-location, Keyword, KM, Price, Address)|
+|Include             |DriverViewingRequests|
+|Preconditions       |Driver can see a list of requests|
+|Postconditions      |Driver searches/sorts the requests|
+|Exceptions          |No requests|
+
+|     |Basic Flow:|
+|-----|---------------------|
+|1    |Driver selects search parameter|
+|2    |Driver enters search value|
+|3    |Request list updates accordingly|
