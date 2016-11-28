@@ -96,32 +96,37 @@ Any parts delegated to part 5
 * ~~US 08.02.01~~
 * **October 31 - November 7**
 * ~~US 01.01.01~~
-* US 01.06.01
+* ~~US 01.06.01~~
 * ~~US 10.01.01~~
-* US 10.02.01
+* ~~US 10.02.01~~
 * **November 7 - November 14**
-* ~~US 01.03.01~~ TEST THIS PLEASE
-* US 01.07.01
+* ~~US 01.03.01~~ 
+* ~~US 01.07.01~~
 * ~~US 05.01.01~~
 * ~~US 05.03.01~~
-* ~~US 05.04.01~~ TEST THIS PLEASE
+* ~~US 05.04.01~~ 
 
 ***
 
 ## What to get done before *Part 5* (November 28, 2016):
 
-**Essential User Stories to be completed for part 5**  
+**Essential User Stories to be completed for part 5**
+* **November 14 - November 21**  
 * ~~US 01.05.01~~
 * ~~US 01.08.01~~
 * ~~US 03.02.01~~
 * ~~US 03.03.01~~
+* **November 21 - November 28**
 * US 04.01.01
-* US 04.02.01
-* US 05.02.01
+* ~~US 04.02.01~~
+* ~~US 04.03.01~~
+* ~~US 05.02.01~~
 * US 08.03.01
 * US 08.04.01
 
-
-### Weekly Release Plan Before Part 5:
-* **November 14 - November 21**
-* **November 21 - November 28**
+## Release Plan for 6th Iteration:
+* User Profile Picture
+* User Profile Bio
+* Search By Distance From Current Location
+* Allow for Payment with Credit Card
+* Allow For Payment With Bitcoid Wallet
