@@ -173,6 +173,7 @@ As a driver, I should be able to search by address or nearby an address.
 
 # <a name="part6"></a> Part 6 
 
+### Current Status: BETA
 ### Release plan for Part 6:
 Below are some requirements we would implement, given a 6th iteration of the project.
 
