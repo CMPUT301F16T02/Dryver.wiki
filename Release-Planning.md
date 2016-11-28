@@ -121,6 +121,38 @@ Any parts delegated to part 5
 * US 08.03.01
 * US 08.04.01
 
+**Optional User Stories**
+**Requirements cluster 1:**
+* US 1.09.01 (car details)
+As a rider, I should see a description of the driver's vehicle.
+
+* US 03.04.01 (car details)
+As a driver, in my profile I can provide details about the vehicle I drive.
+
+* US 04.03.01 (price search)
+As a driver, I should be able filter request searches by price per KM and price.
+
+* US 1.10.01 (ratings)
+As a rider, I want to see some summary rating of the drivers who accepted my offers.
+
+* US 1.11.01 (ratings)
+As a rider, I want to rate a driver for his/her service (1-5).
+
+**Requirements cluster 2:**
+* US 1.09.01 (car details)
+As a rider, I should see a description of the driver's vehicle.
+
+* US 03.04.01 (car details)
+As a driver, in my profile I can provide details about the vehicle I drive.
+
+* US 04.03.01 (price search)
+As a driver, I should be able filter request searches by price per KM and price.
+
+* US 04.04.01 (addresses)
+As a driver, I should be able to see the addresses of the requests.
+ 
+* US 04.05.01 (addresses)
+As a driver, I should be able to search by address or nearby an address.
 
 ### Weekly Release Plan Before Part 5:
 * **November 14 - November 21**
