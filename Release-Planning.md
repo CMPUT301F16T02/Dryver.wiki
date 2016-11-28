@@ -184,7 +184,3 @@ Requests:
 
 UI:
  - Add styling and design to the UI for better look and feel.
-
- Payment: 
- - Add Bitcoin Wallets and Credit as Options for Payment
-
