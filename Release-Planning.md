@@ -128,6 +128,9 @@ Any parts delegated to part 5
 * ~~US 03.02.01~~
 * ~~US 03.03.01~~
 * **November 21 - November 28**
+* ~~US 1.10.01~~
+* ~~US 1.11.01~~
+* ~~US 03.04.01~~
 * US 04.01.01
 * ~~US 04.02.01~~
 * ~~US 04.03.01~~
@@ -135,8 +138,8 @@ Any parts delegated to part 5
 * US 08.03.01
 * US 08.04.01
 
-**Optional User Stories**
-**Requirements cluster 1:**
+**Optional User Stories**  
+**Requirements cluster 1 (We Chose This One):**  
 * US 1.09.01 (car details)
 As a rider, I should see a description of the driver's vehicle.
 
