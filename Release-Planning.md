@@ -157,3 +157,21 @@ As a driver, I should be able to search by address or nearby an address.
 ### Weekly Release Plan Before Part 5:
 * **November 14 - November 21**
 * **November 21 - November 28**
+
+
+### Release plan for Part 6:
+Below are some requirements we would implement, given a 6th iteration of the project.
+
+Profiles:
+ - Implement profile pictures
+ - Implement picture gallery for vehicles.
+
+Requests:
+ - Implement multi-stop requests when choosing start and end points on the map.
+ - Add multiple users to a ride.
+ - Add fare splitting with other riders
+
+UI:
+ - Add styling and design to the UI for better look and feel.
+
+
