@@ -21,8 +21,8 @@
 [Use Case 18: DriverViewsProfileForAcceptedDriver](#use_case_18)  
 [Use Case 19: RiderPhonesDriver](#use_case_19)  
 [Use Case 20: RiderEmailsDriver](#use_case_20)  
-[Use Case 21: RiderRatingDriver](#use_case_20)  
-[Use Case 22: DriverSearchingForRequests](#use_case_20)  
+[Use Case 21: RiderRatingDriver](#use_case_21)  
+[Use Case 22: DriverSearchingForRequests](#use_case_22)  
 
 ##<a name="use_case_1"/>Use Case 1</a>:
 |Use Case Name       |CreateAccount|
